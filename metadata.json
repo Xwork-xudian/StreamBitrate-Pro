@@ -1,0 +1,8 @@
+{
+  "name": "StreamBitrate Pro",
+  "description": "A professional-grade real-time video stream monitoring tool for checking bitrate, resolution, and encoding formats with live charting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
